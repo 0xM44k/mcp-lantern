@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-lantern"
+version = "0.6.1"
+description = "Capability-flow auditor for MCP client configuration files"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+classifiers = ["Topic :: Security", "Environment :: Console", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+mcp-lantern = "mcp_lantern.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mcp_lantern = ["catalog.json", "report_template.html"]
